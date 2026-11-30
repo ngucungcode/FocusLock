@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Khung viền tinh gọn -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,30h48v48h-48z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#4ADE80" />
+    <!-- Chữ F hình học -->
+    <path
+        android:fillColor="#F4F4F5"
+        android:pathData="M37,39h15v4.5h-10v6.5h8.5v4.5h-8.5v14.5h-5z" />
+    <!-- Chữ L hình học -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M57,39h5v25h10v5h-15z" />
+</vector>

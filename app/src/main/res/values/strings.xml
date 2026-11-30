@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="app_short_name">FL</string>
+    <string name="accessibility_service_label">FL Bảo vệ Tập trung</string>
+    <string name="accessibility_service_description">Giúp FocusLock (FL) phát hiện ứng dụng đang mở và chuyển về Màn hình Tập trung khi đang trong phiên học đã đặt trước. Không thu thập hay gửi bất kỳ dữ liệu cá nhân nào ra ngoài thiết bị.</string>
+    <string name="notification_listener_label">FL Lọc Thông báo Tập trung</string>
+    <string name="device_admin_description">Ngăn việc gỡ cài đặt ứng dụng FocusLock một cách bốc đồng khi phiên khoá tập trung đang diễn ra.</string>
+    <string name="quick_tile_label">FL Khoá Nhanh</string>
+</resources>
